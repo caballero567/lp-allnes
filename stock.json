@@ -391,8 +391,8 @@
   },
   "BONIF RESRVA*15GRXRESERVA": {
     "u": "UN",
-    "q": "240/0",
-    "n": 240
+    "q": "239/0",
+    "n": 239
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES": {
     "u": "UN",
@@ -991,8 +991,8 @@
   },
   "IDEAL TABLETA AMANECER MZC LAC CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "4356/23",
-    "n": 4356
+    "q": "4357/23",
+    "n": 4357
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
@@ -1066,7 +1066,7 @@
   },
   "KIRMA CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "647/6",
+    "q": "647/5",
     "n": 647
   },
   "KIRMA CJ 8TR*10U*14GR PRYAPE": {
