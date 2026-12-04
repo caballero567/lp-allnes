@@ -251,8 +251,8 @@
   },
   "BONIF MILO*16GR X MILO|BEBIDAS NE": {
     "u": "UN",
-    "q": "5510/0",
-    "n": 5510
+    "q": "5512/0",
+    "n": 5512
   },
   "BONIF MILO*16GR X MILO|BEBIDAS|IT": {
     "u": "UN",
@@ -541,7 +541,7 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "4272/3",
+    "q": "4272/2",
     "n": 4272
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
@@ -1001,8 +1001,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "11089/17",
-    "n": 11089
+    "q": "11088/5",
+    "n": 11088
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1246,8 +1246,8 @@
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR": {
     "u": "TIRA",
-    "q": "217/0",
-    "n": 217
+    "q": "216/0",
+    "n": 216
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR YAPE": {
     "u": "TIRA",
@@ -1656,7 +1656,7 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 15TR*12U*13GR": {
     "u": "CAJA",
-    "q": "119/14",
+    "q": "119/13",
     "n": 119
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
@@ -1851,7 +1851,7 @@
   },
   "NESTLE MOROCHAS SNACK CJ 8*8U*42GR": {
     "u": "CAJA",
-    "q": "366/3",
+    "q": "366/4",
     "n": 366
   },
   "NESTLE MOROCHAS TACO BOLSA CJ 16*6U*75GR": {
