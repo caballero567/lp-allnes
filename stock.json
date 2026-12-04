@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "1381/0",
-    "n": 1381
+    "q": "1379/0",
+    "n": 1379
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -541,8 +541,8 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "4511/2",
-    "n": 4511
+    "q": "4510/2",
+    "n": 4510
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
     "u": "CAJA",
@@ -615,7 +615,7 @@
     "n": 0
   },
   "CBO: NESTLE MOROCHAS PACK 6*30GR": {
-    "u": "UN",
+    "u": "PACK",
     "q": "0/0",
     "n": 0
   },
@@ -876,7 +876,7 @@
   },
   "ECCO CAFE CJ 10R*14U*10GR": {
     "u": "CAJA",
-    "q": "770/2",
+    "q": "770/1",
     "n": 770
   },
   "ECCO CAFE CJ 10R*14U*12GR": {
@@ -921,11 +921,16 @@
   },
   "ECCO DOYPACK 16X170G PE": {
     "u": "CAJA",
-    "q": "81/15",
+    "q": "81/13",
     "n": 81
   },
   "ECCO DOYPACK 6X170G + JARRA": {
     "u": "CAJA",
+    "q": "0/0",
+    "n": 0
+  },
+  "ECCO SACHET 2(14X10G) PE": {
+    "u": "TIRA",
     "q": "0/0",
     "n": 0
   },
@@ -991,12 +996,12 @@
   },
   "IDEAL TABLETA AMANECER MZC LAC CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "3511/23",
-    "n": 3511
+    "q": "3510/23",
+    "n": 3510
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "11502/21",
+    "q": "11502/9",
     "n": 11502
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
@@ -1051,7 +1056,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "2141/8",
+    "q": "2141/7",
     "n": 2141
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1145,7 +1150,7 @@
     "n": 4757
   },
   "MAGGI CALDO/GALLISOL PACK DP 26U*28.2GR": {
-    "u": "UN",
+    "u": "DISP",
     "q": "0/0",
     "n": 0
   },
@@ -1211,12 +1216,12 @@
   },
   "MAGGI POLVO GUSTO CARNE CJ 80TR*10U*7GR": {
     "u": "CAJA",
-    "q": "9/77",
+    "q": "9/75",
     "n": 9
   },
   "MAGGI POLVO GUSTO GALLINA CJ 80TR*10U*7GR": {
     "u": "CAJA",
-    "q": "42/63",
+    "q": "42/61",
     "n": 42
   },
   "MAGGI SOPA CRIOLLA GLIN FD 12*12*60GR": {
@@ -1241,8 +1246,8 @@
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR": {
     "u": "TIRA",
-    "q": "321/0",
-    "n": 321
+    "q": "320/0",
+    "n": 320
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR YAPE": {
     "u": "TIRA",
@@ -1461,7 +1466,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "476/5",
+    "q": "476/4",
     "n": 476
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
