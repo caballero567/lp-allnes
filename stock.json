@@ -126,8 +126,8 @@
   },
   "BONIF IDEAL CREMOSITA*390GR X IT": {
     "u": "UN",
-    "q": "1992/0",
-    "n": 1992
+    "q": "1789/0",
+    "n": 1789
   },
   "BONIF IDEAL CREMOSITA*390GR X NE": {
     "u": "UN",
@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "942/0",
-    "n": 942
+    "q": "941/0",
+    "n": 941
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -286,8 +286,8 @@
   },
   "BONIF MOROCHAS GALLETA*30GR X GALLETA": {
     "u": "UN",
-    "q": "502/0",
-    "n": 502
+    "q": "501/0",
+    "n": 501
   },
   "BONIF MOROCHAS GALLETA*30GR X S/. CONFITERIA OP": {
     "u": "UN",
@@ -396,8 +396,8 @@
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES": {
     "u": "UN",
-    "q": "2577/0",
-    "n": 2577
+    "q": "2574/0",
+    "n": 2574
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES|IT": {
     "u": "UN",
@@ -541,7 +541,7 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "4293/3",
+    "q": "4293/2",
     "n": 4293
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
@@ -766,7 +766,7 @@
   },
   "CORN FLAKES CJ 8 UN*740 GR": {
     "u": "CAJA",
-    "q": "5/2",
+    "q": "5/1",
     "n": 5
   },
   "DISPLER MOROCHA + DORE CJ 12*6(30G+24G)": {
@@ -1001,8 +1001,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "11095/1",
-    "n": 11095
+    "q": "11093/19",
+    "n": 11093
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1246,8 +1246,8 @@
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR": {
     "u": "TIRA",
-    "q": "221/0",
-    "n": 221
+    "q": "220/0",
+    "n": 220
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR YAPE": {
     "u": "TIRA",
@@ -1546,7 +1546,7 @@
   },
   "NESCAFE TRADICION CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "390/3",
+    "q": "390/2",
     "n": 390
   },
   "NESCAFE TRADICION CJ 8TR*10U*14GR PRYAPE": {
@@ -1686,8 +1686,8 @@
   },
   "NESTLE BESO DE MOZA DP*20U*24GR": {
     "u": "DISP",
-    "q": "1146/0",
-    "n": 1146
+    "q": "1145/0",
+    "n": 1145
   },
   "NESTLE BOMBON MULTIPACK CJ 15*320GR": {
     "u": "CAJA",
@@ -1721,7 +1721,7 @@
   },
   "NESTLE CONDENSADA CJ 24U*393GR": {
     "u": "CAJA",
-    "q": "1503/17",
+    "q": "1503/11",
     "n": 1503
   },
   "NESTLE CONDENSADA CJ 24U*393GR + DULCERA": {
@@ -1836,7 +1836,7 @@
   },
   "NESTLE MOROCHAS GALLETA CLASICA CJ 22*12U*30GR": {
     "u": "CAJA",
-    "q": "502/2",
+    "q": "502/0",
     "n": 502
   },
   "NESTLE MOROCHAS GALLETA DISPLAY CJ 30*6*30GR": {
@@ -1851,7 +1851,7 @@
   },
   "NESTLE MOROCHAS SNACK CJ 8*8U*42GR": {
     "u": "CAJA",
-    "q": "366/6",
+    "q": "366/5",
     "n": 366
   },
   "NESTLE MOROCHAS TACO BOLSA CJ 16*6U*75GR": {
@@ -1866,7 +1866,7 @@
   },
   "NESTLE MOROCHAS TACO EXHIBIDOR CJ 18*6U*75GR": {
     "u": "CAJA",
-    "q": "98/13",
+    "q": "98/10",
     "n": 98
   },
   "NESTLE MOROCHAS WAFER BARRA VAINILLA CJ 8*12U*37GR": {
@@ -1991,7 +1991,7 @@
   },
   "NESTLE SUBLIME CLASICO CJ 24*24U*26GR.": {
     "u": "CAJA",
-    "q": "262/20",
+    "q": "262/19",
     "n": 262
   },
   "NESTLE SUBLIME CLASICO CJ 27*24U*28GR": {
@@ -2051,7 +2051,7 @@
   },
   "NESTLE SUBLIME SONRISA CJ 24*20U*37GR": {
     "u": "CAJA",
-    "q": "294/22",
+    "q": "294/20",
     "n": 294
   },
   "NESTLE SUBLIME SONRISA CJ 24*20U*38GR": {
@@ -2086,7 +2086,7 @@
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*29GR": {
     "u": "CAJA",
-    "q": "362/14",
+    "q": "362/13",
     "n": 362
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*30GR": {
