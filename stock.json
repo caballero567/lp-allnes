@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "1092/0",
-    "n": 1092
+    "q": "1091/0",
+    "n": 1091
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -286,8 +286,8 @@
   },
   "BONIF MOROCHAS GALLETA*30GR X GALLETA": {
     "u": "UN",
-    "q": "527/0",
-    "n": 527
+    "q": "528/0",
+    "n": 528
   },
   "BONIF MOROCHAS GALLETA*30GR X S/. CONFITERIA OP": {
     "u": "UN",
@@ -916,7 +916,7 @@
   },
   "ECCO CEBADA LATA CJ 24U*170GR": {
     "u": "CAJA",
-    "q": "31/13",
+    "q": "31/14",
     "n": 31
   },
   "ECCO DOYPACK 16X170G PE": {
@@ -1071,7 +1071,7 @@
   },
   "KIRMA CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "565/6",
+    "q": "565/7",
     "n": 565
   },
   "KIRMA CJ 8TR*10U*14GR PRYAPE": {
@@ -1146,8 +1146,8 @@
   },
   "MAGGI CALDO/GALLINA DP 26U*18.8GR": {
     "u": "DISP",
-    "q": "4711/0",
-    "n": 4711
+    "q": "4712/0",
+    "n": 4712
   },
   "MAGGI CALDO/GALLISOL PACK DP 26U*28.2GR": {
     "u": "DISP",
@@ -1706,7 +1706,7 @@
   },
   "NESTLE COCOSETTE MAXI WAFER CJ 6DP*24UN*50GR": {
     "u": "CAJA",
-    "q": "118/2",
+    "q": "118/3",
     "n": 118
   },
   "NESTLE COND TOPPING TARRO CJ 96U*100GR": {
@@ -1836,7 +1836,7 @@
   },
   "NESTLE MOROCHAS GALLETA CLASICA CJ 22*12U*30GR": {
     "u": "CAJA",
-    "q": "504/20",
+    "q": "504/21",
     "n": 504
   },
   "NESTLE MOROCHAS GALLETA DISPLAY CJ 30*6*30GR": {
@@ -1931,7 +1931,7 @@
   },
   "NESTLE PRINCESA CHOCOLATE CJ 24*18U*28GR": {
     "u": "CAJA",
-    "q": "116/10",
+    "q": "116/11",
     "n": 116
   },
   "NESTLE SORRENTO CJ 30*20U*32GR": {
