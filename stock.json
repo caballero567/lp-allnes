@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "846/0",
-    "n": 846
+    "q": "844/0",
+    "n": 844
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -396,8 +396,8 @@
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES": {
     "u": "UN",
-    "q": "2529/0",
-    "n": 2529
+    "q": "2528/0",
+    "n": 2528
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES|IT": {
     "u": "UN",
@@ -541,8 +541,8 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "4259/2",
-    "n": 4259
+    "q": "4257/1",
+    "n": 4257
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
     "u": "CAJA",
@@ -1001,7 +1001,7 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "11041/22",
+    "q": "11041/6",
     "n": 11041
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
@@ -1031,8 +1031,8 @@
   },
   "KIRMA (MEDIA TIRA) TR*8U*7GR": {
     "u": "TIRA",
-    "q": "1161/0",
-    "n": 1161
+    "q": "1160/0",
+    "n": 1160
   },
   "KIRMA (MEDIA TIRA) TR*8U*7GR PRYAPE": {
     "u": "TIRA",
@@ -1056,7 +1056,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "2103/10",
+    "q": "2103/6",
     "n": 2103
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1101,7 +1101,7 @@
   },
   "KIRMA LATA CJ 12U*180GR": {
     "u": "CAJA",
-    "q": "79/2",
+    "q": "79/1",
     "n": 79
   },
   "KIRMA(MEDIA TIRA)TIRA*5U*14GR": {
@@ -1206,8 +1206,8 @@
   },
   "MAGGI MEZCLA LISTA PARA APANAR DP 15U*80GR": {
     "u": "DISP",
-    "q": "174/5",
-    "n": 174
+    "q": "173/14",
+    "n": 173
   },
   "MAGGI MEZCLA LISTA POLLO BRASA CJ 15U*45GR": {
     "u": "CAJA",
@@ -1281,8 +1281,8 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR": {
     "u": "CAJA",
-    "q": "594/1",
-    "n": 594
+    "q": "593/2",
+    "n": 593
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR PRYAPE": {
     "u": "CAJA",
@@ -1331,7 +1331,7 @@
   },
   "NAN 2 BB FÓRMULA LIQ CONC CJ 8PACK*6U*390GR": {
     "u": "CAJA",
-    "q": "456/3",
+    "q": "456/2",
     "n": 456
   },
   "NAN 3 BB FÓRMULA LIQ CONC CJ 24U*390GR": {
@@ -1371,8 +1371,8 @@
   },
   "NESCAFE (MEDIA TIRA) TR* 9U*7GR": {
     "u": "TIRA",
-    "q": "335/0",
-    "n": 335
+    "q": "334/0",
+    "n": 334
   },
   "NESCAFE (MEDIA TIRA) TR* 9U*7GR PRYAPE": {
     "u": "TIRA",
@@ -1466,7 +1466,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "462/2",
+    "q": "462/1",
     "n": 462
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
@@ -1546,7 +1546,7 @@
   },
   "NESCAFE TRADICION CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "387/3",
+    "q": "387/0",
     "n": 387
   },
   "NESCAFE TRADICION CJ 8TR*10U*14GR PRYAPE": {
@@ -1586,7 +1586,7 @@
   },
   "NESCAFE TRADICION DP ZIPPER CJ 24U*45GR": {
     "u": "CAJA",
-    "q": "102/23",
+    "q": "102/17",
     "n": 102
   },
   "NESCAFE TRADICION DP ZIPPER CJ 24U*50GR": {
@@ -1686,8 +1686,8 @@
   },
   "NESTLE BESO DE MOZA DP*20U*24GR": {
     "u": "DISP",
-    "q": "1121/0",
-    "n": 1121
+    "q": "1119/0",
+    "n": 1119
   },
   "NESTLE BOMBON MULTIPACK CJ 15*320GR": {
     "u": "CAJA",
@@ -1721,7 +1721,7 @@
   },
   "NESTLE CONDENSADA CJ 24U*393GR": {
     "u": "CAJA",
-    "q": "1500/23",
+    "q": "1500/17",
     "n": 1500
   },
   "NESTLE CONDENSADA CJ 24U*393GR + DULCERA": {
@@ -1741,7 +1741,7 @@
   },
   "NESTLE CREMA DE LECHE CJ 48U*300GR": {
     "u": "CAJA",
-    "q": "61/41",
+    "q": "61/38",
     "n": 61
   },
   "NESTLE DORE GALLETA INDIVIDUAL CJ 24*6U*24GR": {
@@ -1836,8 +1836,8 @@
   },
   "NESTLE MOROCHAS GALLETA CLASICA CJ 22*12U*30GR": {
     "u": "CAJA",
-    "q": "500/2",
-    "n": 500
+    "q": "499/21",
+    "n": 499
   },
   "NESTLE MOROCHAS GALLETA DISPLAY CJ 30*6*30GR": {
     "u": "CAJA",
@@ -1991,7 +1991,7 @@
   },
   "NESTLE SUBLIME CLASICO CJ 24*24U*26GR.": {
     "u": "CAJA",
-    "q": "261/21",
+    "q": "261/20",
     "n": 261
   },
   "NESTLE SUBLIME CLASICO CJ 27*24U*28GR": {
@@ -2086,7 +2086,7 @@
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*29GR": {
     "u": "CAJA",
-    "q": "361/17",
+    "q": "361/16",
     "n": 361
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*30GR": {
