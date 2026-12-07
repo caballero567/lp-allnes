@@ -371,8 +371,8 @@
   },
   "BONIF NESCAGE GOLD 11GR PE": {
     "u": "UN",
-    "q": "2118/0",
-    "n": 2118
+    "q": "2114/0",
+    "n": 2114
   },
   "BONIF NESQUIK OPTISTART*13GR X BEBIDAS POLVO": {
     "u": "UN",
@@ -401,8 +401,8 @@
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES": {
     "u": "UN",
-    "q": "1879/0",
-    "n": 1879
+    "q": "1878/0",
+    "n": 1878
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES|IT": {
     "u": "UN",
@@ -1011,8 +1011,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "8199/20",
-    "n": 8199
+    "q": "8198/20",
+    "n": 8198
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1066,7 +1066,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "2023/7",
+    "q": "2023/4",
     "n": 2023
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1256,8 +1256,8 @@
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR": {
     "u": "TIRA",
-    "q": "23/0",
-    "n": 23
+    "q": "24/0",
+    "n": 24
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR YAPE": {
     "u": "TIRA",
@@ -1276,7 +1276,7 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR": {
     "u": "CAJA",
-    "q": "519/4",
+    "q": "519/3",
     "n": 519
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR PRYAPE": {
@@ -1476,7 +1476,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "392/4",
+    "q": "392/0",
     "n": 392
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
@@ -1666,7 +1666,7 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 15TR*12U*13GR": {
     "u": "CAJA",
-    "q": "112/8",
+    "q": "112/7",
     "n": 112
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
@@ -1776,7 +1776,7 @@
   },
   "NESTLE EL MANJAR CJ 48U*200GR": {
     "u": "CAJA",
-    "q": "97/12",
+    "q": "97/9",
     "n": 97
   },
   "NESTLE ESTRELLA NAVIDEÑA CJ 24*6*8GR PE": {
@@ -1796,7 +1796,7 @@
   },
   "NESTLE LECHE COND DOYPACK 36X180G PE": {
     "u": "CAJA",
-    "q": "46/14",
+    "q": "46/11",
     "n": 46
   },
   "NESTLE LENTEJAS BOLSA CJ 24*24U*16GR": {
@@ -2011,7 +2011,7 @@
   },
   "NESTLE SUBLIME CRISPY CJ 12(20X20G) PE": {
     "u": "CAJA",
-    "q": "181/6",
+    "q": "181/8",
     "n": 181
   },
   "NESTLE SUBLIME DUO CJ 21DP12U*28GR": {
