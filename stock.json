@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "5411/0",
-    "n": 5411
+    "q": "5410/0",
+    "n": 5410
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -371,8 +371,8 @@
   },
   "BONIF NESCAGE GOLD 11GR PE": {
     "u": "UN",
-    "q": "2034/0",
-    "n": 2034
+    "q": "2031/0",
+    "n": 2031
   },
   "BONIF NESQUIK OPTISTART*13GR X BEBIDAS POLVO": {
     "u": "UN",
@@ -401,8 +401,8 @@
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES": {
     "u": "UN",
-    "q": "1802/0",
-    "n": 1802
+    "q": "1801/0",
+    "n": 1801
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES|IT": {
     "u": "UN",
@@ -446,8 +446,8 @@
   },
   "BONIF SUBLIME WAFER POWER*30GR X CHOCOLATE": {
     "u": "UN",
-    "q": "1899/0",
-    "n": 1899
+    "q": "1898/0",
+    "n": 1898
   },
   "BONIF TOPPING 100GR - FECHA CORTA": {
     "u": "UN",
@@ -746,8 +746,8 @@
   },
   "COCOA (MEDIA TIRA) TR*12U*10GR": {
     "u": "TIRA",
-    "q": "701/0",
-    "n": 701
+    "q": "700/0",
+    "n": 700
   },
   "COMBO EXHIBIDOR NESTLE (SUB CLA-SUB SON-KIT-PRIN-TRIANGULO)": {
     "u": "CBO",
@@ -886,7 +886,7 @@
   },
   "ECCO CAFE CJ 10R*14U*10GR": {
     "u": "CAJA",
-    "q": "681/7",
+    "q": "681/6",
     "n": 681
   },
   "ECCO CAFE CJ 10R*14U*12GR": {
@@ -926,7 +926,7 @@
   },
   "ECCO CEBADA LATA CJ 24U*170GR": {
     "u": "CAJA",
-    "q": "237/3",
+    "q": "237/2",
     "n": 237
   },
   "ECCO DOYPACK 16X170G PE": {
@@ -1006,13 +1006,13 @@
   },
   "IDEAL TABLETA AMANECER MZC LAC CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "2760/5",
-    "n": 2760
+    "q": "2759/16",
+    "n": 2759
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "8135/5",
-    "n": 8135
+    "q": "8133/23",
+    "n": 8133
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1066,8 +1066,8 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "2013/1",
-    "n": 2013
+    "q": "2012/9",
+    "n": 2012
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
     "u": "CAJA",
@@ -1146,7 +1146,7 @@
   },
   "MAGGI CALDO CUBO GALLINA 20(12X28.2G) PE": {
     "u": "CAJA",
-    "q": "34/2",
+    "q": "34/0",
     "n": 34
   },
   "MAGGI CALDO/CARNE DP 26U*18.8GR": {
@@ -1276,7 +1276,7 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR": {
     "u": "CAJA",
-    "q": "475/2",
+    "q": "475/1",
     "n": 475
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR PRYAPE": {
@@ -1291,7 +1291,7 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR": {
     "u": "CAJA",
-    "q": "629/4",
+    "q": "629/1",
     "n": 629
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR PRYAPE": {
@@ -1336,7 +1336,7 @@
   },
   "NAN 2 BB FÓRMULA LIQ CONC CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "44/2",
+    "q": "44/0",
     "n": 44
   },
   "NAN 2 BB FÓRMULA LIQ CONC CJ 8PACK*6U*390GR": {
@@ -1476,7 +1476,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "384/9",
+    "q": "384/6",
     "n": 384
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
@@ -1666,8 +1666,8 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 15TR*12U*13GR": {
     "u": "CAJA",
-    "q": "111/0",
-    "n": 111
+    "q": "110/14",
+    "n": 110
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
     "u": "CAJA",
@@ -1721,7 +1721,7 @@
   },
   "NESTLE COND TOPPING TARRO CJ 96U*100GR": {
     "u": "CAJA",
-    "q": "227/32",
+    "q": "227/31",
     "n": 227
   },
   "NESTLE CONDENSADA A/F CJ 96U*100GR": {
@@ -1846,7 +1846,7 @@
   },
   "NESTLE MOROCHAS GALLETA CLASICA CJ 22*12U*30GR": {
     "u": "CAJA",
-    "q": "470/11",
+    "q": "470/10",
     "n": 470
   },
   "NESTLE MOROCHAS GALLETA DISPLAY CJ 30*6*30GR": {
@@ -2011,7 +2011,7 @@
   },
   "NESTLE SUBLIME CRISPY CJ 12(20X20G) PE": {
     "u": "CAJA",
-    "q": "178/11",
+    "q": "178/10",
     "n": 178
   },
   "NESTLE SUBLIME DUO CJ 21DP12U*28GR": {
@@ -2056,7 +2056,7 @@
   },
   "NESTLE SUBLIME SONRISA BLANCO CJ 24*20U*38GR": {
     "u": "CAJA",
-    "q": "96/10",
+    "q": "96/9",
     "n": 96
   },
   "NESTLE SUBLIME SONRISA CJ 24*20U*37GR": {
@@ -2096,7 +2096,7 @@
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*29GR": {
     "u": "CAJA",
-    "q": "348/5",
+    "q": "348/4",
     "n": 348
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*30GR": {
