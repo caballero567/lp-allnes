@@ -371,8 +371,8 @@
   },
   "BONIF NESCAGE GOLD 11GR PE": {
     "u": "UN",
-    "q": "866/0",
-    "n": 866
+    "q": "867/0",
+    "n": 867
   },
   "BONIF NESQUIK OPTISTART*13GR X BEBIDAS POLVO": {
     "u": "UN",
@@ -1491,7 +1491,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "488/10",
+    "q": "488/11",
     "n": 488
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
@@ -1746,7 +1746,7 @@
   },
   "NESTLE CONDENSADA CJ 24U*393GR": {
     "u": "CAJA",
-    "q": "1654/4",
+    "q": "1654/5",
     "n": 1654
   },
   "NESTLE CONDENSADA CJ 24U*393GR + DULCERA": {
@@ -1761,7 +1761,7 @@
   },
   "NESTLE CREMA DE LECHE A/F CJ 48U*160GR": {
     "u": "CAJA",
-    "q": "39/5",
+    "q": "39/7",
     "n": 39
   },
   "NESTLE CREMA DE LECHE CJ 48U*300GR": {
@@ -1806,7 +1806,7 @@
   },
   "NESTLE LCA TOPPING TARRO 48U*397GR": {
     "u": "CAJA",
-    "q": "308/14",
+    "q": "308/15",
     "n": 308
   },
   "NESTLE LECHE COND DOYPACK 36X180G PE": {
