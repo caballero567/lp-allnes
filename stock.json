@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "7445/0",
-    "n": 7445
+    "q": "7443/0",
+    "n": 7443
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -446,8 +446,8 @@
   },
   "BONIF SUBLIME WAFER POWER*30GR X CHOCOLATE": {
     "u": "UN",
-    "q": "514/0",
-    "n": 514
+    "q": "513/0",
+    "n": 513
   },
   "BONIF TOPPING 100GR - FECHA CORTA": {
     "u": "UN",
@@ -551,7 +551,7 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "3000/3",
+    "q": "3000/1",
     "n": 3000
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
@@ -1006,13 +1006,13 @@
   },
   "IDEAL TABLETA AMANECER MZC LAC CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "4506/2",
-    "n": 4506
+    "q": "4505/1",
+    "n": 4505
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "4661/14",
-    "n": 4661
+    "q": "4657/14",
+    "n": 4657
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1041,8 +1041,8 @@
   },
   "KIRMA (MEDIA TIRA) TR*8U*7GR": {
     "u": "TIRA",
-    "q": "795/0",
-    "n": 795
+    "q": "794/0",
+    "n": 794
   },
   "KIRMA (MEDIA TIRA) TR*8U*7GR PRYAPE": {
     "u": "TIRA",
@@ -1066,7 +1066,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "2446/9",
+    "q": "2446/7",
     "n": 2446
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1156,8 +1156,8 @@
   },
   "MAGGI CALDO/GALLINA DP 26U*18.8GR": {
     "u": "DISP",
-    "q": "5582/0",
-    "n": 5582
+    "q": "5581/0",
+    "n": 5581
   },
   "MAGGI CALDO/GALLISOL PACK DP 26U*28.2GR": {
     "u": "DISP",
@@ -1256,8 +1256,8 @@
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR": {
     "u": "TIRA",
-    "q": "64/0",
-    "n": 64
+    "q": "63/0",
+    "n": 63
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR YAPE": {
     "u": "TIRA",
@@ -1341,7 +1341,7 @@
   },
   "NAN 2 BB FÓRMULA LIQ CONC CJ 8PACK*6U*390GR": {
     "u": "CAJA",
-    "q": "585/1",
+    "q": "585/0",
     "n": 585
   },
   "NAN 3 BB FÓRMULA LIQ CONC CJ 24U*390GR": {
@@ -1356,7 +1356,7 @@
   },
   "NATURES HEART BEB ALM SABOR VAIN S/AZU CJ 12*946ML": {
     "u": "CAJA",
-    "q": "5/4",
+    "q": "5/3",
     "n": 5
   },
   "NATURES HEART BEB ALMENDRA CON AZUCAR CJ 12U*946ML": {
@@ -1376,7 +1376,7 @@
   },
   "NATURES HEART BEBIDA DE COCO SIN/ AZUCAR CJ 12U*946ML": {
     "u": "CAJA",
-    "q": "44/7",
+    "q": "44/5",
     "n": 44
   },
   "NESC GOLD DOY PACK 16X135GR PE": {
@@ -1666,7 +1666,7 @@
   },
   "NESQUIK OPTISTART CHOC CJ 24U*380GR": {
     "u": "CAJA",
-    "q": "109/10",
+    "q": "109/8",
     "n": 109
   },
   "NESQUIK OPTISTART CHOC CJ 24U*400GR": {
@@ -1681,7 +1681,7 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 15TR*12U*13GR": {
     "u": "CAJA",
-    "q": "241/11",
+    "q": "241/10",
     "n": 241
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
@@ -1711,8 +1711,8 @@
   },
   "NESTLE BESO DE MOZA DP*20U*24GR": {
     "u": "DISP",
-    "q": "3187/0",
-    "n": 3187
+    "q": "3186/0",
+    "n": 3186
   },
   "NESTLE BOMBON MULTIPACK CJ 15*320GR": {
     "u": "CAJA",
@@ -1746,7 +1746,7 @@
   },
   "NESTLE CONDENSADA CJ 24U*393GR": {
     "u": "CAJA",
-    "q": "1588/9",
+    "q": "1588/5",
     "n": 1588
   },
   "NESTLE CONDENSADA CJ 24U*393GR + DULCERA": {
@@ -1761,7 +1761,7 @@
   },
   "NESTLE CREMA DE LECHE A/F CJ 48U*160GR": {
     "u": "CAJA",
-    "q": "36/44",
+    "q": "36/42",
     "n": 36
   },
   "NESTLE CREMA DE LECHE CJ 48U*300GR": {
@@ -2026,7 +2026,7 @@
   },
   "NESTLE SUBLIME CRISPY CJ 12(20X20G) PE": {
     "u": "CAJA",
-    "q": "129/7",
+    "q": "129/6",
     "n": 129
   },
   "NESTLE SUBLIME DUO CJ 21DP12U*28GR": {
