@@ -126,8 +126,8 @@
   },
   "BONIF IDEAL CREMOSITA*390GR X IT": {
     "u": "UN",
-    "q": "7820/0",
-    "n": 7820
+    "q": "7811/0",
+    "n": 7811
   },
   "BONIF IDEAL CREMOSITA*390GR X NE": {
     "u": "UN",
@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "5710/0",
-    "n": 5710
+    "q": "5708/0",
+    "n": 5708
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -231,8 +231,8 @@
   },
   "BONIF MAGGI CUBITO GALLINA*18.8GR X CULINARIOS|CULINARIOS": {
     "u": "UN",
-    "q": "2431/0",
-    "n": 2431
+    "q": "2422/0",
+    "n": 2422
   },
   "BONIF MAGGI CUBITO GALLINA*18.8GR X MAGGI CALDO|CULINARIOS": {
     "u": "UN",
@@ -371,8 +371,8 @@
   },
   "BONIF NESCAGE GOLD 11GR PE": {
     "u": "UN",
-    "q": "99/0",
-    "n": 99
+    "q": "98/0",
+    "n": 98
   },
   "BONIF NESQUIK OPTISTART*13GR X BEBIDAS POLVO": {
     "u": "UN",
@@ -551,7 +551,7 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "1697/1",
+    "q": "1697/0",
     "n": 1697
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
@@ -821,7 +821,7 @@
   },
   "DONOFRIO COCOA DOYPACK CAJA 12*150GR": {
     "u": "CAJA",
-    "q": "9/11",
+    "q": "9/7",
     "n": 9
   },
   "DONOFRIO PANDULCE BOLSA CJA 6*490GR": {
@@ -1011,8 +1011,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "10989/12",
-    "n": 10989
+    "q": "10977/12",
+    "n": 10977
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1081,7 +1081,7 @@
   },
   "KIRMA CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "1102/2",
+    "q": "1102/0",
     "n": 1102
   },
   "KIRMA CJ 8TR*10U*14GR PRYAPE": {
@@ -1151,13 +1151,13 @@
   },
   "MAGGI CALDO/CARNE DP 26U*18.8GR": {
     "u": "DISP",
-    "q": "1196/0",
-    "n": 1196
+    "q": "1195/0",
+    "n": 1195
   },
   "MAGGI CALDO/GALLINA DP 26U*18.8GR": {
     "u": "DISP",
-    "q": "5110/0",
-    "n": 5110
+    "q": "5103/0",
+    "n": 5103
   },
   "MAGGI CALDO/GALLISOL PACK DP 26U*28.2GR": {
     "u": "DISP",
@@ -1246,7 +1246,7 @@
   },
   "MAGGI SOPA POLLO/FIDEOS CJ 12*12*57GR": {
     "u": "CAJA",
-    "q": "42/8",
+    "q": "42/7",
     "n": 42
   },
   "MAGGI SOPA POLLO/FIDEOS DP*12*57GR": {
@@ -1446,8 +1446,8 @@
   },
   "NESCAFE FINA SELECCION CJ 12U*170GR": {
     "u": "CAJA",
-    "q": "20/0",
-    "n": 20
+    "q": "19/10",
+    "n": 19
   },
   "NESCAFE FINA SELECCION CJ 12U*200GR": {
     "u": "CAJA",
@@ -1491,7 +1491,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "395/5",
+    "q": "395/4",
     "n": 395
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
@@ -1716,8 +1716,8 @@
   },
   "NESTLE BOMBON MULTIPACK CJ 15*320GR": {
     "u": "CAJA",
-    "q": "98/0",
-    "n": 98
+    "q": "97/10",
+    "n": 97
   },
   "NESTLE BOMBON MULTIPACK CJ 15*360GR": {
     "u": "CAJA",
@@ -1751,7 +1751,7 @@
   },
   "NESTLE CONDENSADA CJ 24U*393GR": {
     "u": "CAJA",
-    "q": "1413/14",
+    "q": "1413/8",
     "n": 1413
   },
   "NESTLE CONDENSADA CJ 24U*393GR + DULCERA": {
@@ -1796,7 +1796,7 @@
   },
   "NESTLE EL MANJAR CJ 48U*200GR": {
     "u": "CAJA",
-    "q": "67/31",
+    "q": "67/29",
     "n": 67
   },
   "NESTLE ESTRELLA NAVIDEÑA CJ 24*6*8GR PE": {
