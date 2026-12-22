@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "5555/0",
-    "n": 5555
+    "q": "5556/0",
+    "n": 5556
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -401,8 +401,8 @@
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES": {
     "u": "UN",
-    "q": "1588/0",
-    "n": 1588
+    "q": "1590/0",
+    "n": 1590
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES|IT": {
     "u": "UN",
@@ -1461,8 +1461,8 @@
   },
   "NESCAFE GOLD (MEDIA TIRA) TR*5 UN*11GR": {
     "u": "TIRA",
-    "q": "98/0",
-    "n": 98
+    "q": "99/0",
+    "n": 99
   },
   "NESCAFE GOLD BLEND CJ12*50GR": {
     "u": "CAJA",
@@ -2021,7 +2021,7 @@
   },
   "NESTLE SUBLIME CLASICO CJ 24*24U*26GR.": {
     "u": "CAJA",
-    "q": "270/10",
+    "q": "270/12",
     "n": 270
   },
   "NESTLE SUBLIME CLASICO CJ 27*24U*28GR": {
@@ -2041,7 +2041,7 @@
   },
   "NESTLE SUBLIME DUO CJ 21DP30U*28GR": {
     "u": "CAJA",
-    "q": "66/5",
+    "q": "66/6",
     "n": 66
   },
   "NESTLE SUBLIME EXTREMO CJ 24*15U*50GR": {
