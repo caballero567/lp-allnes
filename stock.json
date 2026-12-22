@@ -251,8 +251,8 @@
   },
   "BONIF MILO*16GR X MILO|BEBIDAS NE": {
     "u": "UN",
-    "q": "2999/0",
-    "n": 2999
+    "q": "2997/0",
+    "n": 2997
   },
   "BONIF MILO*16GR X MILO|BEBIDAS|IT": {
     "u": "UN",
@@ -286,8 +286,8 @@
   },
   "BONIF MOROCHAS GALLETA*30GR X GALLETA": {
     "u": "UN",
-    "q": "543/0",
-    "n": 543
+    "q": "542/0",
+    "n": 542
   },
   "BONIF MOROCHAS GALLETA*30GR X S/. CONFITERIA OP": {
     "u": "UN",
@@ -831,13 +831,13 @@
   },
   "DONOFRIO PANETON BOLSA CJ 6*880GR": {
     "u": "CAJA",
-    "q": "295/2",
-    "n": 295
+    "q": "294/4",
+    "n": 294
   },
   "DONOFRIO PANETON CAJA CJ 6*880GR": {
     "u": "CAJA",
-    "q": "572/0",
-    "n": 572
+    "q": "571/4",
+    "n": 571
   },
   "DONOFRIO PANETON CAJA CJ*3X1.3KG": {
     "u": "CAJA",
@@ -1011,7 +1011,7 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "14811/22",
+    "q": "14811/4",
     "n": 14811
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
@@ -1066,7 +1066,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "3272/9",
+    "q": "3272/7",
     "n": 3272
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1541,7 +1541,7 @@
   },
   "NESCAFE TRADICION CJ 12TR*18U*7GR": {
     "u": "CAJA",
-    "q": "216/5",
+    "q": "216/2",
     "n": 216
   },
   "NESCAFE TRADICION CJ 12TR*18U*7GR PRYAPE": {
@@ -1666,7 +1666,7 @@
   },
   "NESQUIK OPTISTART CHOC CJ 24U*380GR": {
     "u": "CAJA",
-    "q": "96/22",
+    "q": "96/20",
     "n": 96
   },
   "NESQUIK OPTISTART CHOC CJ 24U*400GR": {
@@ -1681,12 +1681,12 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 15TR*12U*13GR": {
     "u": "CAJA",
-    "q": "215/4",
+    "q": "215/3",
     "n": 215
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
     "u": "CAJA",
-    "q": "41/45",
+    "q": "41/42",
     "n": 41
   },
   "NEST LCA TOPPING40X200GPR2CUCHARASGRTSPE": {
@@ -1781,7 +1781,7 @@
   },
   "NESTLE DORE GALLETA TACO CJ 27U*230GR": {
     "u": "CAJA",
-    "q": "220/8",
+    "q": "220/2",
     "n": 220
   },
   "NESTLE EL MANJAR BOL 12U*1KG": {
@@ -1866,7 +1866,7 @@
   },
   "NESTLE MOROCHAS GALLETA CLASICA CJ 22*12U*30GR": {
     "u": "CAJA",
-    "q": "554/6",
+    "q": "554/5",
     "n": 554
   },
   "NESTLE MOROCHAS GALLETA DISPLAY CJ 30*6*30GR": {
