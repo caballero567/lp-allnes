@@ -231,8 +231,8 @@
   },
   "BONIF MAGGI CUBITO GALLINA*18.8GR X CULINARIOS|CULINARIOS": {
     "u": "UN",
-    "q": "2303/0",
-    "n": 2303
+    "q": "2302/0",
+    "n": 2302
   },
   "BONIF MAGGI CUBITO GALLINA*18.8GR X MAGGI CALDO|CULINARIOS": {
     "u": "UN",
@@ -251,8 +251,8 @@
   },
   "BONIF MILO*16GR X MILO|BEBIDAS NE": {
     "u": "UN",
-    "q": "2943/0",
-    "n": 2943
+    "q": "2939/0",
+    "n": 2939
   },
   "BONIF MILO*16GR X MILO|BEBIDAS|IT": {
     "u": "UN",
@@ -451,8 +451,8 @@
   },
   "BONIF TOPPING 100GR - FECHA CORTA FV 20.01": {
     "u": "UN",
-    "q": "12006/0",
-    "n": 12006
+    "q": "12005/0",
+    "n": 12005
   },
   "BONIF TRIANGULO CLASICO*30GR XS/. CHOCOLATE|CHOCOLATES": {
     "u": "UN",
@@ -551,7 +551,7 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "1391/3",
+    "q": "1391/0",
     "n": 1391
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
@@ -746,8 +746,8 @@
   },
   "COCOA (MEDIA TIRA) TR*12U*10GR": {
     "u": "TIRA",
-    "q": "434/0",
-    "n": 434
+    "q": "433/0",
+    "n": 433
   },
   "COMBO EXHIBIDOR NESTLE (SUB CLA-SUB SON-KIT-PRIN-TRIANGULO)": {
     "u": "CBO",
@@ -836,8 +836,8 @@
   },
   "DONOFRIO PANETON CAJA CJ 6*880GR": {
     "u": "CAJA",
-    "q": "488/3",
-    "n": 488
+    "q": "487/3",
+    "n": 487
   },
   "DONOFRIO PANETON CAJA CJ*3X1.3KG": {
     "u": "CAJA",
@@ -886,7 +886,7 @@
   },
   "ECCO CAFE CJ 10R*14U*10GR": {
     "u": "CAJA",
-    "q": "1249/3",
+    "q": "1249/2",
     "n": 1249
   },
   "ECCO CAFE CJ 10R*14U*12GR": {
@@ -1011,8 +1011,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "14240/3",
-    "n": 14240
+    "q": "14239/15",
+    "n": 14239
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1116,8 +1116,8 @@
   },
   "KIRMA(MEDIA TIRA)TIRA*5U*14GR": {
     "u": "TIRA",
-    "q": "128/0",
-    "n": 128
+    "q": "129/0",
+    "n": 129
   },
   "KIRMA(MEDIA TIRA)TIRA*5U*14GR PRYAPE": {
     "u": "TIRA",
@@ -1246,7 +1246,7 @@
   },
   "MAGGI SOPA POLLO/FIDEOS CJ 12*12*57GR": {
     "u": "CAJA",
-    "q": "67/9",
+    "q": "67/8",
     "n": 67
   },
   "MAGGI SOPA POLLO/FIDEOS DP*12*57GR": {
@@ -1406,8 +1406,8 @@
   },
   "NESCAFE (MEDIA TIRA) *5 U*14GR": {
     "u": "TIRA",
-    "q": "95/0",
-    "n": 95
+    "q": "96/0",
+    "n": 96
   },
   "NESCAFE (MEDIA TIRA) *5 U*14GR PRYAPE": {
     "u": "TIRA",
@@ -1676,17 +1676,17 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 12*470GR": {
     "u": "CAJA",
-    "q": "15/8",
+    "q": "15/5",
     "n": 15
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 15TR*12U*13GR": {
     "u": "CAJA",
-    "q": "215/1",
+    "q": "215/0",
     "n": 215
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
     "u": "CAJA",
-    "q": "41/39",
+    "q": "41/36",
     "n": 41
   },
   "NEST LCA TOPPING40X200GPR2CUCHARASGRTSPE": {
@@ -1771,7 +1771,7 @@
   },
   "NESTLE CREMA DE LECHE CJ 48U*300GR": {
     "u": "CAJA",
-    "q": "94/38",
+    "q": "94/34",
     "n": 94
   },
   "NESTLE DORE GALLETA INDIVIDUAL CJ 24*6U*24GR": {
