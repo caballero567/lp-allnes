@@ -371,8 +371,8 @@
   },
   "BONIF NESCAGE GOLD 11GR PE": {
     "u": "UN",
-    "q": "27/0",
-    "n": 27
+    "q": "28/0",
+    "n": 28
   },
   "BONIF NESQUIK OPTISTART*13GR X BEBIDAS POLVO": {
     "u": "UN",
@@ -551,7 +551,7 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "1516/0",
+    "q": "1516/1",
     "n": 1516
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
@@ -816,7 +816,7 @@
   },
   "DONOFRIO COCOA CAJA 7TR*24U*10GR": {
     "u": "CAJA",
-    "q": "150/4",
+    "q": "150/5",
     "n": 150
   },
   "DONOFRIO COCOA DOYPACK CAJA 12*150GR": {
@@ -831,8 +831,8 @@
   },
   "DONOFRIO PANETON BOLSA CJ 6*880GR": {
     "u": "CAJA",
-    "q": "357/5",
-    "n": 357
+    "q": "358/0",
+    "n": 358
   },
   "DONOFRIO PANETON CAJA CJ 6*880GR": {
     "u": "CAJA",
@@ -1006,8 +1006,8 @@
   },
   "IDEAL TABLETA AMANECER MZC LAC CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "3660/18",
-    "n": 3660
+    "q": "3661/0",
+    "n": 3661
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
@@ -1491,7 +1491,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "667/2",
+    "q": "667/3",
     "n": 667
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
