@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "5001/0",
-    "n": 5001
+    "q": "5002/0",
+    "n": 5002
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -1066,8 +1066,8 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "3241/11",
-    "n": 3241
+    "q": "3242/0",
+    "n": 3242
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
     "u": "CAJA",
@@ -1106,7 +1106,7 @@
   },
   "KIRMA DOY PACK ZIPPER CJ 24U*45GR": {
     "u": "CAJA",
-    "q": "226/12",
+    "q": "226/13",
     "n": 226
   },
   "KIRMA LATA CJ 12U*180GR": {
