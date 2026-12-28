@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "4162/0",
-    "n": 4162
+    "q": "4189/0",
+    "n": 4189
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -231,8 +231,8 @@
   },
   "BONIF MAGGI CUBITO GALLINA*18.8GR X CULINARIOS|CULINARIOS": {
     "u": "UN",
-    "q": "1914/0",
-    "n": 1914
+    "q": "1913/0",
+    "n": 1913
   },
   "BONIF MAGGI CUBITO GALLINA*18.8GR X MAGGI CALDO|CULINARIOS": {
     "u": "UN",
@@ -286,8 +286,8 @@
   },
   "BONIF MOROCHAS GALLETA*30GR X GALLETA": {
     "u": "UN",
-    "q": "290/0",
-    "n": 290
+    "q": "289/0",
+    "n": 289
   },
   "BONIF MOROCHAS GALLETA*30GR X S/. CONFITERIA OP": {
     "u": "UN",
@@ -551,8 +551,8 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "1197/0",
-    "n": 1197
+    "q": "1195/0",
+    "n": 1195
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
     "u": "CAJA",
@@ -886,7 +886,7 @@
   },
   "ECCO CAFE CJ 10R*14U*10GR": {
     "u": "CAJA",
-    "q": "1126/5",
+    "q": "1126/4",
     "n": 1126
   },
   "ECCO CAFE CJ 10R*14U*12GR": {
@@ -1011,7 +1011,7 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "16042/20",
+    "q": "16042/2",
     "n": 16042
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
@@ -1066,7 +1066,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "2502/7",
+    "q": "2502/6",
     "n": 2502
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1151,13 +1151,13 @@
   },
   "MAGGI CALDO/CARNE DP 26U*18.8GR": {
     "u": "DISP",
-    "q": "1915/0",
-    "n": 1915
+    "q": "1914/0",
+    "n": 1914
   },
   "MAGGI CALDO/GALLINA DP 26U*18.8GR": {
     "u": "DISP",
-    "q": "10211/0",
-    "n": 10211
+    "q": "10209/0",
+    "n": 10209
   },
   "MAGGI CALDO/GALLISOL PACK DP 26U*28.2GR": {
     "u": "DISP",
@@ -1231,7 +1231,7 @@
   },
   "MAGGI POLVO GUSTO GALLINA CJ 80TR*10U*7GR": {
     "u": "CAJA",
-    "q": "76/29",
+    "q": "76/25",
     "n": 76
   },
   "MAGGI SOPA CRIOLLA GLIN FD 12*12*60GR": {
@@ -1461,8 +1461,8 @@
   },
   "NESCAFE GOLD (MEDIA TIRA) TR*5 UN*11GR": {
     "u": "TIRA",
-    "q": "3/0",
-    "n": 3
+    "q": "2/0",
+    "n": 2
   },
   "NESCAFE GOLD BLEND CJ12*50GR": {
     "u": "CAJA",
@@ -1686,7 +1686,7 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
     "u": "CAJA",
-    "q": "37/5",
+    "q": "37/2",
     "n": 37
   },
   "NEST LCA TOPPING40X200GPR2CUCHARASGRTSPE": {
@@ -1731,7 +1731,7 @@
   },
   "NESTLE COCOSETTE MAXI WAFER CJ 6DP*24UN*50GR": {
     "u": "CAJA",
-    "q": "136/1",
+    "q": "136/0",
     "n": 136
   },
   "NESTLE COND TOPPING TARRO CJ 96U*100GR": {
@@ -1776,7 +1776,7 @@
   },
   "NESTLE DORE GALLETA INDIVIDUAL CJ 24*6U*24GR": {
     "u": "CAJA",
-    "q": "35/1",
+    "q": "35/0",
     "n": 35
   },
   "NESTLE DORE GALLETA TACO CJ 27U*230GR": {
@@ -2031,8 +2031,8 @@
   },
   "NESTLE SUBLIME CRISPY CJ 12(20X20G) PE": {
     "u": "CAJA",
-    "q": "86/2",
-    "n": 86
+    "q": "85/11",
+    "n": 85
   },
   "NESTLE SUBLIME DUO CJ 21DP12U*28GR": {
     "u": "CAJA",
@@ -2041,7 +2041,7 @@
   },
   "NESTLE SUBLIME DUO CJ 21DP30U*28GR": {
     "u": "CAJA",
-    "q": "63/9",
+    "q": "63/8",
     "n": 63
   },
   "NESTLE SUBLIME EXTREMO CJ 24*15U*50GR": {
