@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "4241/0",
-    "n": 4241
+    "q": "4223/0",
+    "n": 4223
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -251,8 +251,8 @@
   },
   "BONIF MILO*16GR X MILO|BEBIDAS NE": {
     "u": "UN",
-    "q": "2548/0",
-    "n": 2548
+    "q": "2524/0",
+    "n": 2524
   },
   "BONIF MILO*16GR X MILO|BEBIDAS|IT": {
     "u": "UN",
@@ -821,8 +821,8 @@
   },
   "DONOFRIO COCOA DOYPACK CAJA 12*150GR": {
     "u": "CAJA",
-    "q": "6/11",
-    "n": 6
+    "q": "5/11",
+    "n": 5
   },
   "DONOFRIO PANDULCE BOLSA CJA 6*490GR": {
     "u": "CAJA",
@@ -926,12 +926,12 @@
   },
   "ECCO CEBADA LATA CJ 24U*170GR": {
     "u": "CAJA",
-    "q": "48/14",
-    "n": 48
+    "q": "47/14",
+    "n": 47
   },
   "ECCO DOYPACK 16X170G PE": {
     "u": "CAJA",
-    "q": "138/6",
+    "q": "138/0",
     "n": 138
   },
   "ECCO DOYPACK 6X170G + JARRA": {
@@ -1106,7 +1106,7 @@
   },
   "KIRMA DOY PACK ZIPPER CJ 24U*45GR": {
     "u": "CAJA",
-    "q": "213/13",
+    "q": "213/1",
     "n": 213
   },
   "KIRMA LATA CJ 12U*180GR": {
@@ -1146,7 +1146,7 @@
   },
   "MAGGI CALDO CUBO GALLINA 20(12X28.2G) PE": {
     "u": "CAJA",
-    "q": "88/5",
+    "q": "88/3",
     "n": 88
   },
   "MAGGI CALDO/CARNE DP 26U*18.8GR": {
@@ -1501,7 +1501,7 @@
   },
   "NESCAFE GOLD SIGNATURE JAR 12X95G PE": {
     "u": "CAJA",
-    "q": "8/3",
+    "q": "8/1",
     "n": 8
   },
   "NESCAFE GOLD SIGNATURE JAR 6X190G PE": {
@@ -1641,8 +1641,8 @@
   },
   "NESCAFE TRADICION TRADICION CJ 12U*170GR": {
     "u": "CAJA",
-    "q": "51/0",
-    "n": 51
+    "q": "50/9",
+    "n": 50
   },
   "NESCFE CAJA 8*(*10*15GR+KIRMAK*5UN*7GR)": {
     "u": "CAJA",
@@ -1666,8 +1666,8 @@
   },
   "NESQUIK OPTISTART CHOC CJ 24U*380GR": {
     "u": "CAJA",
-    "q": "86/4",
-    "n": 86
+    "q": "85/22",
+    "n": 85
   },
   "NESQUIK OPTISTART CHOC CJ 24U*400GR": {
     "u": "CAJA",
@@ -1686,8 +1686,8 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
     "u": "CAJA",
-    "q": "37/2",
-    "n": 37
+    "q": "36/44",
+    "n": 36
   },
   "NEST LCA TOPPING40X200GPR2CUCHARASGRTSPE": {
     "u": "CAJA",
