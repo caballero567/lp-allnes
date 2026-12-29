@@ -166,8 +166,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "3809/0",
-    "n": 3809
+    "q": "3806/0",
+    "n": 3806
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -286,8 +286,8 @@
   },
   "BONIF MOROCHAS GALLETA*30GR X GALLETA": {
     "u": "UN",
-    "q": "257/0",
-    "n": 257
+    "q": "256/0",
+    "n": 256
   },
   "BONIF MOROCHAS GALLETA*30GR X S/. CONFITERIA OP": {
     "u": "UN",
@@ -401,8 +401,8 @@
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES": {
     "u": "UN",
-    "q": "3602/0",
-    "n": 3602
+    "q": "3599/0",
+    "n": 3599
   },
   "BONIF SUBLIME CLASICO* 26GR X CHOCOLATES|CHOCOLATES|IT": {
     "u": "UN",
@@ -551,8 +551,8 @@
   },
   "BUON NATALE PANETON BOLSA CJA 6*800GR": {
     "u": "CAJA",
-    "q": "1172/4",
-    "n": 1172
+    "q": "1171/3",
+    "n": 1171
   },
   "BUON NATALE PANETON CAJA CJA 6*750GR": {
     "u": "CAJA",
@@ -911,7 +911,7 @@
   },
   "ECCO CEBADA DOYPACK CJ 15U*250GR": {
     "u": "CAJA",
-    "q": "61/10",
+    "q": "61/9",
     "n": 61
   },
   "ECCO CEBADA INSTANT CJ 24U*80GR": {
@@ -926,12 +926,12 @@
   },
   "ECCO CEBADA LATA CJ 24U*170GR": {
     "u": "CAJA",
-    "q": "31/20",
+    "q": "31/17",
     "n": 31
   },
   "ECCO DOYPACK 16X170G PE": {
     "u": "CAJA",
-    "q": "135/14",
+    "q": "135/10",
     "n": 135
   },
   "ECCO DOYPACK 6X170G + JARRA": {
@@ -1011,8 +1011,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "18161/9",
-    "n": 18161
+    "q": "18160/9",
+    "n": 18160
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1041,8 +1041,8 @@
   },
   "KIRMA (MEDIA TIRA) TR*8U*7GR": {
     "u": "TIRA",
-    "q": "426/0",
-    "n": 426
+    "q": "425/0",
+    "n": 425
   },
   "KIRMA (MEDIA TIRA) TR*8U*7GR PRYAPE": {
     "u": "TIRA",
@@ -1066,7 +1066,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "3120/9",
+    "q": "3120/5",
     "n": 3120
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1081,7 +1081,7 @@
   },
   "KIRMA CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "1462/4",
+    "q": "1462/2",
     "n": 1462
   },
   "KIRMA CJ 8TR*10U*14GR PRYAPE": {
@@ -1106,7 +1106,7 @@
   },
   "KIRMA DOY PACK ZIPPER CJ 24U*45GR": {
     "u": "CAJA",
-    "q": "210/9",
+    "q": "210/8",
     "n": 210
   },
   "KIRMA LATA CJ 12U*180GR": {
@@ -1146,7 +1146,7 @@
   },
   "MAGGI CALDO CUBO GALLINA 20(12X28.2G) PE": {
     "u": "CAJA",
-    "q": "82/16",
+    "q": "82/15",
     "n": 82
   },
   "MAGGI CALDO/CARNE DP 26U*18.8GR": {
@@ -1341,7 +1341,7 @@
   },
   "NAN 2 BB FÓRMULA LIQ CONC CJ 8PACK*6U*390GR": {
     "u": "CAJA",
-    "q": "379/3",
+    "q": "379/1",
     "n": 379
   },
   "NAN 3 BB FÓRMULA LIQ CONC CJ 24U*390GR": {
@@ -1461,8 +1461,8 @@
   },
   "NESCAFE GOLD (MEDIA TIRA) TR*5 UN*11GR": {
     "u": "TIRA",
-    "q": "472/0",
-    "n": 472
+    "q": "470/0",
+    "n": 470
   },
   "NESCAFE GOLD BLEND CJ12*50GR": {
     "u": "CAJA",
@@ -1691,7 +1691,7 @@
   },
   "NEST LCA TOPPING40X200GPR2CUCHARASGRTSPE": {
     "u": "CAJA",
-    "q": "35/13",
+    "q": "35/10",
     "n": 35
   },
   "NESTLE AFHS PANETON BOLSA 6X750G PE": {
@@ -1731,7 +1731,7 @@
   },
   "NESTLE COCOSETTE MAXI WAFER CJ 6DP*24UN*50GR": {
     "u": "CAJA",
-    "q": "133/2",
+    "q": "133/1",
     "n": 133
   },
   "NESTLE COND TOPPING TARRO CJ 96U*100GR": {
@@ -1781,7 +1781,7 @@
   },
   "NESTLE DORE GALLETA TACO CJ 27U*230GR": {
     "u": "CAJA",
-    "q": "182/25",
+    "q": "182/23",
     "n": 182
   },
   "NESTLE EL MANJAR BOL 12U*1KG": {
@@ -1796,7 +1796,7 @@
   },
   "NESTLE EL MANJAR CJ 48U*200GR": {
     "u": "CAJA",
-    "q": "129/25",
+    "q": "129/24",
     "n": 129
   },
   "NESTLE ESTRELLA NAVIDEÑA CJ 24*6*8GR PE": {
@@ -1866,7 +1866,7 @@
   },
   "NESTLE MOROCHAS GALLETA CLASICA CJ 22*12U*30GR": {
     "u": "CAJA",
-    "q": "490/17",
+    "q": "490/13",
     "n": 490
   },
   "NESTLE MOROCHAS GALLETA DISPLAY CJ 30*6*30GR": {
@@ -1891,8 +1891,8 @@
   },
   "NESTLE MOROCHAS TACO BOLSA CJ 18*6U*75GR": {
     "u": "CAJA",
-    "q": "563/0",
-    "n": 563
+    "q": "562/9",
+    "n": 562
   },
   "NESTLE MOROCHAS TACO EXHIBIDOR CJ 18*6U*75GR": {
     "u": "CAJA",
@@ -1961,7 +1961,7 @@
   },
   "NESTLE PRINCESA CHOCOLATE CJ 24*18U*28GR": {
     "u": "CAJA",
-    "q": "151/18",
+    "q": "151/17",
     "n": 151
   },
   "NESTLE SORRENTO CJ 30*20U*32GR": {
@@ -1976,7 +1976,7 @@
   },
   "NESTLE SUBLIME ALMENDRA TABL CJ 72U*100GR": {
     "u": "CAJA",
-    "q": "0/37",
+    "q": "0/36",
     "n": 0
   },
   "NESTLE SUBLIME ALMENDRAS 32(12*26GR) PE": {
@@ -2016,12 +2016,12 @@
   },
   "NESTLE SUBLIME CHOCOLATE CJ 28*30U*14GR": {
     "u": "CAJA",
-    "q": "8/5",
+    "q": "8/4",
     "n": 8
   },
   "NESTLE SUBLIME CLASICO CJ 24*24U*26GR.": {
     "u": "CAJA",
-    "q": "247/14",
+    "q": "247/12",
     "n": 247
   },
   "NESTLE SUBLIME CLASICO CJ 27*24U*28GR": {
@@ -2031,7 +2031,7 @@
   },
   "NESTLE SUBLIME CRISPY CJ 12(20X20G) PE": {
     "u": "CAJA",
-    "q": "80/11",
+    "q": "80/9",
     "n": 80
   },
   "NESTLE SUBLIME DUO CJ 21DP12U*28GR": {
@@ -2096,7 +2096,7 @@
   },
   "NESTLE SUBLIME WAFER POWER CJ 33*6U*25GR": {
     "u": "CAJA",
-    "q": "3/11",
+    "q": "3/9",
     "n": 3
   },
   "NESTLE TRIANGULO BOLA NAVIDEÑA CJ 24X72G PE": {
@@ -2116,7 +2116,7 @@
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*29GR": {
     "u": "CAJA",
-    "q": "505/9",
+    "q": "505/7",
     "n": 505
   },
   "NESTLE TRIANGULO CLASICO CJ 24*20U*30GR": {
