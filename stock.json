@@ -171,8 +171,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "3667/0",
-    "n": 3667
+    "q": "3662/0",
+    "n": 3662
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -926,8 +926,8 @@
   },
   "ECCO CAFE CJ 10R*14U*10GR": {
     "u": "CAJA",
-    "q": "1319/0",
-    "n": 1319
+    "q": "1318/0",
+    "n": 1318
   },
   "ECCO CAFE CJ 10R*14U*12GR": {
     "u": "CAJA",
@@ -956,7 +956,7 @@
   },
   "ECCO CEBADA INSTANT CJ 24U*80GR": {
     "u": "CAJA",
-    "q": "88/9",
+    "q": "88/7",
     "n": 88
   },
   "ECCO CEBADA LATA CJ 24U* 50GR": {
@@ -1051,8 +1051,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "17899/10",
-    "n": 17899
+    "q": "17888/22",
+    "n": 17888
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1121,8 +1121,8 @@
   },
   "KIRMA CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "1445/0",
-    "n": 1445
+    "q": "1444/7",
+    "n": 1444
   },
   "KIRMA CJ 8TR*10U*14GR PRYAPE": {
     "u": "CAJA",
@@ -1296,8 +1296,8 @@
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR": {
     "u": "TIRA",
-    "q": "514/0",
-    "n": 514
+    "q": "513/0",
+    "n": 513
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR YAPE": {
     "u": "TIRA",
@@ -1316,7 +1316,7 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR": {
     "u": "CAJA",
-    "q": "267/1",
+    "q": "267/0",
     "n": 267
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR PRYAPE": {
@@ -1331,7 +1331,7 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR": {
     "u": "CAJA",
-    "q": "921/4",
+    "q": "921/5",
     "n": 921
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR PRYAPE": {
@@ -1396,8 +1396,8 @@
   },
   "NAN 3 BB FÓRMULA LIQ CONC CJ 8PACK*6U*390GR": {
     "u": "CAJA",
-    "q": "293/1",
-    "n": 293
+    "q": "290/7",
+    "n": 290
   },
   "NATURES HEART BEB ALM SABOR VAIN S/AZU CJ 12*946ML": {
     "u": "CAJA",
@@ -1486,8 +1486,8 @@
   },
   "NESCAFE DESCAF ORIGINAL CJ 12U*40GR": {
     "u": "CAJA",
-    "q": "16/2",
-    "n": 16
+    "q": "15/2",
+    "n": 15
   },
   "NESCAFE FINA SELECCION CJ 12U*170GR": {
     "u": "CAJA",
@@ -1611,7 +1611,7 @@
   },
   "NESCAFE TRADICION CJ 24*100GR": {
     "u": "CAJA",
-    "q": "7/16",
+    "q": "7/15",
     "n": 7
   },
   "NESCAFE TRADICION CJ 8TR*10U*14GR": {
@@ -1671,8 +1671,8 @@
   },
   "NESCAFE TRADICION FCO CJ 24U*50GR": {
     "u": "CAJA",
-    "q": "27/18",
-    "n": 27
+    "q": "26/18",
+    "n": 26
   },
   "NESCAFE TRADICION LATA CJ 16U*190+TAZA": {
     "u": "CAJA",
@@ -1761,7 +1761,7 @@
   },
   "NESTLE BOMBON MULTIPACK CJ 15*320GR": {
     "u": "CAJA",
-    "q": "180/7",
+    "q": "180/6",
     "n": 180
   },
   "NESTLE BOMBON MULTIPACK CJ 15*360GR": {
@@ -1796,7 +1796,7 @@
   },
   "NESTLE CONDENSADA CJ 24U*393GR": {
     "u": "CAJA",
-    "q": "2707/18",
+    "q": "2707/16",
     "n": 2707
   },
   "NESTLE CONDENSADA CJ 24U*393GR + DULCERA": {
@@ -1841,8 +1841,8 @@
   },
   "NESTLE EL MANJAR CJ 48U*200GR": {
     "u": "CAJA",
-    "q": "128/5",
-    "n": 128
+    "q": "127/47",
+    "n": 127
   },
   "NESTLE ESTRELLA NAVIDEÑA CJ 24*6*8GR PE": {
     "u": "CAJA",
@@ -2086,7 +2086,7 @@
   },
   "NESTLE SUBLIME DUO CJ 21DP30U*28GR": {
     "u": "CAJA",
-    "q": "61/16",
+    "q": "61/15",
     "n": 61
   },
   "NESTLE SUBLIME EXTREMO CJ 24*15U*50GR": {
