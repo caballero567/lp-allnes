@@ -171,8 +171,8 @@
   },
   "BONIF KIRMA*7GR X CAFE|CAFÉS": {
     "u": "UN",
-    "q": "3748/0",
-    "n": 3748
+    "q": "3746/0",
+    "n": 3746
   },
   "BONIF KIRMA*8GR X BEBIDAS|BEBIDAS": {
     "u": "UN",
@@ -376,8 +376,8 @@
   },
   "BONIF NESCAGE GOLD 11GR PE": {
     "u": "UN",
-    "q": "239/0",
-    "n": 239
+    "q": "238/0",
+    "n": 238
   },
   "BONIF NESQUIK OPTISTART*13GR X BEBIDAS POLVO": {
     "u": "UN",
@@ -456,8 +456,8 @@
   },
   "BONIF TOPPING 100GR - FECHA CORTA FV 20.01": {
     "u": "UN",
-    "q": "9155/0",
-    "n": 9155
+    "q": "9151/0",
+    "n": 9151
   },
   "BONIF TRIANGULO CLASICO*30GR XS/. CHOCOLATE|CHOCOLATES": {
     "u": "UN",
@@ -579,6 +579,11 @@
     "q": "0/0",
     "n": 0
   },
+  "CANASTA NAVIDEÑA - INAFECTO": {
+    "u": "UN",
+    "q": "0/0",
+    "n": 0
+  },
   "CARRO CON PULSERA": {
     "u": "UN",
     "q": "4/0",
@@ -675,7 +680,7 @@
     "n": 0
   },
   "CBO:12 UN SUBLIME CLASICO + 10 UN SUBLIME SONRISA": {
-    "u": "CBO",
+    "u": "UN",
     "q": "0/0",
     "n": 0
   },
@@ -921,8 +926,8 @@
   },
   "ECCO CAFE CJ 10R*14U*10GR": {
     "u": "CAJA",
-    "q": "1327/1",
-    "n": 1327
+    "q": "1326/8",
+    "n": 1326
   },
   "ECCO CAFE CJ 10R*14U*12GR": {
     "u": "CAJA",
@@ -1046,8 +1051,8 @@
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR": {
     "u": "CAJA",
-    "q": "18162/20",
-    "n": 18162
+    "q": "18160/16",
+    "n": 18160
   },
   "IDEAL TABLETA CREMOSITA MZC LACT CJ 24U*390GR+1UND MAGGI 7GR": {
     "u": "CAJA",
@@ -1101,7 +1106,7 @@
   },
   "KIRMA CJ 12TR*16U*7GR": {
     "u": "CAJA",
-    "q": "3108/10",
+    "q": "3108/8",
     "n": 3108
   },
   "KIRMA CJ 12TR*16U*7GR PRYAPE": {
@@ -1116,7 +1121,7 @@
   },
   "KIRMA CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "1454/6",
+    "q": "1454/4",
     "n": 1454
   },
   "KIRMA CJ 8TR*10U*14GR PRYAPE": {
@@ -1191,11 +1196,11 @@
   },
   "MAGGI CALDO/GALLINA DP 26U*18.8GR": {
     "u": "DISP",
-    "q": "10114/0",
-    "n": 10114
+    "q": "10113/0",
+    "n": 10113
   },
   "MAGGI CALDO/GALLISOL PACK DP 26U*28.2GR": {
-    "u": "DISP",
+    "u": "UN",
     "q": "0/0",
     "n": 0
   },
@@ -1291,8 +1296,8 @@
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR": {
     "u": "TIRA",
-    "q": "526/0",
-    "n": 526
+    "q": "525/0",
+    "n": 525
   },
   "MILO (MEDIA TIRA) CHOC ACTI-E GRANUL TR*12U*16GR YAPE": {
     "u": "TIRA",
@@ -1311,7 +1316,7 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR": {
     "u": "CAJA",
-    "q": "291/4",
+    "q": "291/2",
     "n": 291
   },
   "MILO CHOC ACTI-E GRANUL CJ 5TR*8U*48GR PRYAPE": {
@@ -1326,7 +1331,7 @@
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR": {
     "u": "CAJA",
-    "q": "928/3",
+    "q": "928/1",
     "n": 928
   },
   "MILO CHOC ACTI-E GRANUL CJ 6TR*24U*16GR PRYAPE": {
@@ -1346,7 +1351,7 @@
   },
   "MILO CHOC ACTI-GO DOY PACK CJ 12U*350GR": {
     "u": "CAJA",
-    "q": "139/6",
+    "q": "139/5",
     "n": 139
   },
   "MILO CHOC ACTI-GO LATA CJ 12U*380GR": {
@@ -1381,7 +1386,7 @@
   },
   "NAN 2 BB FÓRMULA LIQ CONC CJ 8PACK*6U*390GR": {
     "u": "CAJA",
-    "q": "365/7",
+    "q": "365/5",
     "n": 365
   },
   "NAN 3 BB FÓRMULA LIQ CONC CJ 24U*390GR": {
@@ -1531,7 +1536,7 @@
   },
   "NESCAFE GOLD CJ 12TR*10*11G": {
     "u": "CAJA",
-    "q": "593/7",
+    "q": "593/6",
     "n": 593
   },
   "NESCAFE GOLD FCO VIDRIO CJ 12U*100GR": {
@@ -1611,7 +1616,7 @@
   },
   "NESCAFE TRADICION CJ 8TR*10U*14GR": {
     "u": "CAJA",
-    "q": "1098/1",
+    "q": "1098/0",
     "n": 1098
   },
   "NESCAFE TRADICION CJ 8TR*10U*14GR PRYAPE": {
@@ -1706,7 +1711,7 @@
   },
   "NESQUIK OPTISTART CHOC CJ 24U*380GR": {
     "u": "CAJA",
-    "q": "81/12",
+    "q": "81/10",
     "n": 81
   },
   "NESQUIK OPTISTART CHOC CJ 24U*400GR": {
@@ -1721,7 +1726,7 @@
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 15TR*12U*13GR": {
     "u": "CAJA",
-    "q": "195/7",
+    "q": "195/4",
     "n": 195
   },
   "NESQUIK OPTISTART CHOCOLATE CJ 48*190GR": {
@@ -1741,7 +1746,7 @@
   },
   "NESTLE BESO DE MOZA A/S CJ 24DP*9U*24GR": {
     "u": "CAJA",
-    "q": "3/19",
+    "q": "3/18",
     "n": 3
   },
   "NESTLE BESO DE MOZA CJ8*DP*20UN*24G": {
@@ -1816,7 +1821,7 @@
   },
   "NESTLE DORE GALLETA INDIVIDUAL CJ 24*6U*24GR": {
     "u": "CAJA",
-    "q": "33/5",
+    "q": "33/3",
     "n": 33
   },
   "NESTLE DORE GALLETA TACO CJ 27U*230GR": {
@@ -1846,7 +1851,7 @@
   },
   "NESTLE KIT KAT 4 FINGER CHOC CJA 8*12*41.5GR": {
     "u": "CAJA",
-    "q": "88/3",
+    "q": "88/2",
     "n": 88
   },
   "NESTLE LCA TOPPING TARRO 48U*397GR": {
@@ -1861,7 +1866,7 @@
   },
   "NESTLE LENTEJAS BOLSA CJ 24*24U*16GR": {
     "u": "CAJA",
-    "q": "39/15",
+    "q": "39/13",
     "n": 39
   },
   "NESTLE LENTEJAS CONFIT CHOC CJ 24*20U*30GR": {
@@ -1906,7 +1911,7 @@
   },
   "NESTLE MOROCHAS GALLETA CLASICA CJ 22*12U*30GR": {
     "u": "CAJA",
-    "q": "484/19",
+    "q": "484/17",
     "n": 484
   },
   "NESTLE MOROCHAS GALLETA DISPLAY CJ 30*6*30GR": {
@@ -1996,7 +2001,7 @@
   },
   "NESTLE PRINCESA CHOCOLATE CJ 24*16U*8GR": {
     "u": "CAJA",
-    "q": "0/0",
+    "q": "0/19",
     "n": 0
   },
   "NESTLE PRINCESA CHOCOLATE CJ 24*18U*28GR": {
@@ -2011,7 +2016,7 @@
   },
   "NESTLE SUBLIME ALMENDRA CJ 24*15U*50GR": {
     "u": "CAJA",
-    "q": "45/1",
+    "q": "45/0",
     "n": 45
   },
   "NESTLE SUBLIME ALMENDRA TABL CJ 72U*100GR": {
@@ -2061,7 +2066,7 @@
   },
   "NESTLE SUBLIME CLASICO CJ 24*24U*26GR.": {
     "u": "CAJA",
-    "q": "246/2",
+    "q": "246/1",
     "n": 246
   },
   "NESTLE SUBLIME CLASICO CJ 27*24U*28GR": {
@@ -2081,12 +2086,12 @@
   },
   "NESTLE SUBLIME DUO CJ 21DP30U*28GR": {
     "u": "CAJA",
-    "q": "62/2",
+    "q": "62/1",
     "n": 62
   },
   "NESTLE SUBLIME EXTREMO CJ 24*15U*50GR": {
     "u": "CAJA",
-    "q": "43/6",
+    "q": "43/4",
     "n": 43
   },
   "NESTLE SUBLIME GALLETA CJ 12DP*24UN*28GR": {
@@ -2136,7 +2141,7 @@
   },
   "NESTLE SUBLIME WAFER POWER CJ 33*6U*25GR": {
     "u": "CAJA",
-    "q": "1/29",
+    "q": "1/28",
     "n": 1
   },
   "NESTLE TRIANGULO BOLA NAVIDEÑA CJ 24X72G PE": {
@@ -2615,7 +2620,7 @@
     "n": 0
   },
   "TRASL.GRAT CIELO AGUA SIN GAS PAQ*15UN*625ML": {
-    "u": "UN",
+    "u": "PQTE",
     "q": "0/0",
     "n": 0
   },
